@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/Morozko-smotret-onlain/7737");
+  window.location.replace("https://smotrim-filmix.xyz/Mazer-2026-F4ew");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
